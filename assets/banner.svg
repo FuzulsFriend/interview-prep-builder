@@ -1,0 +1,112 @@
+<svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="400" fill="#0A0E1A"/>
+
+  <!-- Subtle grid -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E2A3A" stroke-width="0.5"/>
+    </pattern>
+    <linearGradient id="glowLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00C8CB" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00C8CB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glowRight" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0%" stop-color="#002B49" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#002B49" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" fill="url(#grid)"/>
+  <rect width="350" height="400" fill="url(#glowLeft)"/>
+  <rect x="850" width="350" height="400" fill="url(#glowRight)"/>
+
+  <!-- Left: Browser mock-up -->
+  <g transform="translate(60, 80)">
+    <!-- Browser window -->
+    <rect x="0" y="0" width="340" height="240" rx="10" fill="#111827" stroke="#1E2A3A" stroke-width="1.5"/>
+    <!-- Title bar -->
+    <rect x="0" y="0" width="340" height="32" rx="10" fill="#1E2A3A"/>
+    <rect x="0" y="22" width="340" height="10" fill="#1E2A3A"/>
+    <!-- Traffic lights -->
+    <circle cx="18" cy="16" r="5" fill="#EF4444" opacity="0.8"/>
+    <circle cx="34" cy="16" r="5" fill="#EAB308" opacity="0.8"/>
+    <circle cx="50" cy="16" r="5" fill="#22C55E" opacity="0.8"/>
+    <!-- Tab bar -->
+    <rect x="10" y="38" width="46" height="20" rx="4" fill="#00C8CB" opacity="0.9"/>
+    <text x="33" y="52" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#0A0E1A" font-weight="700" text-anchor="middle">TMAY</text>
+    <rect x="60" y="38" width="46" height="20" rx="4" fill="#1E2A3A"/>
+    <text x="83" y="52" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#64748B" text-anchor="middle">Demo</text>
+    <rect x="110" y="38" width="50" height="20" rx="4" fill="#1E2A3A"/>
+    <text x="135" y="52" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#64748B" text-anchor="middle">Questions</text>
+    <rect x="164" y="38" width="40" height="20" rx="4" fill="#1E2A3A"/>
+    <text x="184" y="52" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#64748B" text-anchor="middle">Vocab</text>
+    <rect x="208" y="38" width="50" height="20" rx="4" fill="#1E2A3A"/>
+    <text x="233" y="52" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#64748B" text-anchor="middle">Readiness</text>
+    <rect x="262" y="38" width="40" height="20" rx="4" fill="#1E2A3A"/>
+    <text x="282" y="52" font-family="Inter, system-ui, sans-serif" font-size="8" fill="#64748B" text-anchor="middle">Sim</text>
+    <!-- Content area -->
+    <rect x="10" y="66" width="320" height="4" rx="2" fill="#1E2A3A"/>
+    <!-- Hook line (teal) -->
+    <rect x="10" y="78" width="240" height="10" rx="2" fill="#00C8CB" opacity="0.3"/>
+    <rect x="10" y="78" width="100" height="10" rx="2" fill="#00C8CB" opacity="0.6"/>
+    <!-- Body lines -->
+    <rect x="10" y="96" width="300" height="6" rx="2" fill="#1E2A3A"/>
+    <rect x="10" y="108" width="280" height="6" rx="2" fill="#1E2A3A"/>
+    <rect x="10" y="120" width="260" height="6" rx="2" fill="#1E2A3A"/>
+    <!-- Divider -->
+    <rect x="10" y="136" width="320" height="1" fill="#1E2A3A"/>
+    <!-- Checklist items -->
+    <rect x="10" y="146" width="12" height="12" rx="2" fill="#22C55E" opacity="0.7"/>
+    <rect x="28" y="149" width="140" height="6" rx="2" fill="#1E2A3A"/>
+    <rect x="10" y="164" width="12" height="12" rx="2" fill="#22C55E" opacity="0.7"/>
+    <rect x="28" y="167" width="120" height="6" rx="2" fill="#1E2A3A"/>
+    <rect x="10" y="182" width="12" height="12" rx="2" fill="#1E2A3A"/>
+    <rect x="28" y="185" width="160" height="6" rx="2" fill="#1E2A3A"/>
+    <!-- Countdown badge -->
+    <rect x="200" y="146" width="120" height="30" rx="6" fill="#002B49" stroke="#00C8CB" stroke-width="1" opacity="0.9"/>
+    <text x="260" y="157" font-family="Inter, system-ui, sans-serif" font-size="7" fill="#00C8CB" text-anchor="middle" opacity="0.8">COUNTDOWN</text>
+    <text x="260" y="169" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#E2E8F0" font-weight="700" text-anchor="middle">4h 30m</text>
+    <!-- Mic + speaker icons -->
+    <circle cx="200" cy="210" r="12" fill="#1E2A3A"/>
+    <text x="200" y="214" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#00C8CB" text-anchor="middle">🎤</text>
+    <circle cx="230" cy="210" r="12" fill="#1E2A3A"/>
+    <text x="230" y="214" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#00C8CB" text-anchor="middle">🔊</text>
+  </g>
+
+  <!-- Center divider line -->
+  <line x1="460" y1="60" x2="460" y2="340" stroke="#1E2A3A" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Right: Title and features -->
+  <g transform="translate(500, 0)">
+    <!-- Eyebrow label -->
+    <rect x="0" y="70" width="160" height="22" rx="11" fill="#002B49" stroke="#00C8CB" stroke-width="1"/>
+    <text x="80" y="85" font-family="Inter, system-ui, sans-serif" font-size="11" fill="#00C8CB" font-weight="600" text-anchor="middle" letter-spacing="1">CLAUDE CODE SKILL</text>
+
+    <!-- Title -->
+    <text x="0" y="136" font-family="Inter, system-ui, sans-serif" font-size="42" font-weight="800" fill="#E2E8F0">Interview Prep</text>
+    <text x="0" y="182" font-family="Inter, system-ui, sans-serif" font-size="42" font-weight="800" fill="#00C8CB">Builder</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="218" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#64748B">Generate a personalized interview prep app</text>
+    <text x="0" y="238" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#64748B">from a prompt. One file. No dependencies.</text>
+
+    <!-- Feature pills -->
+    <rect x="0" y="260" width="110" height="26" rx="13" fill="#111827" stroke="#1E2A3A" stroke-width="1"/>
+    <text x="55" y="277" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0" text-anchor="middle">🎤 Voice TTS/STT</text>
+
+    <rect x="120" y="260" width="98" height="26" rx="13" fill="#111827" stroke="#1E2A3A" stroke-width="1"/>
+    <text x="169" y="277" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0" text-anchor="middle">📊 Heatmap</text>
+
+    <rect x="228" y="260" width="110" height="26" rx="13" fill="#111827" stroke="#1E2A3A" stroke-width="1"/>
+    <text x="283" y="277" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0" text-anchor="middle">🃏 Flashcards</text>
+
+    <rect x="0" y="294" width="104" height="26" rx="13" fill="#111827" stroke="#1E2A3A" stroke-width="1"/>
+    <text x="52" y="311" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0" text-anchor="middle">⏱ Sim Timer</text>
+
+    <rect x="114" y="294" width="130" height="26" rx="13" fill="#111827" stroke="#1E2A3A" stroke-width="1"/>
+    <text x="179" y="311" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#E2E8F0" text-anchor="middle">✅ Pre-flight Check</text>
+
+    <!-- By line -->
+    <text x="0" y="356" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#334155">by FuzulsFriend · MIT License</text>
+  </g>
+</svg>
